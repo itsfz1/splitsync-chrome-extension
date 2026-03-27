@@ -3,9 +3,7 @@
   "name": "SplitSync",
   "version": "1.0.0",
   "description": "Synchronize scrolling across side-by-side tabs in Chrome's native Split View. Perfect for comparing pages and research.",
-  "permissions": [
-    "tabs"
-  ],
+  "permissions": [],
   "host_permissions": [
     "<all_urls>"
   ],
